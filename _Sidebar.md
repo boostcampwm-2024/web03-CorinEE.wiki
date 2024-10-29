@@ -7,4 +7,9 @@
 - [📑 그라운드 룰](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%93%91-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [🔒 컨벤션](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%94%92-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🚩 깃 브랜치 전략](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-- [회의록](https://conscious-chill-1ee.notion.site/12d3b8b7e1a0804cb5eafcf89baeddcb?v=12d3b8b7e1a08157ac23000ca38d75e0)
+
+# 회의록
+- [10/22 (킥 오프 미팅)](https://www.notion.so/10-22-12d3b8b7e1a0814c9758de2fa4abf11a?pvs=4)
+- [10/24 (오프라인 모임)](https://www.notion.so/10-24-12d3b8b7e1a0819c8750d6e1583baa2f?pvs=4)
+- [10/28 회의록](https://www.notion.so/10-28-12d3b8b7e1a0812bab47f32a9402e288?pvs=4)
+- [10/29 회의록](https://www.notion.so/10-29-77266c6f99d94f82aa9d37cd7f22e9a2?pvs=4)
