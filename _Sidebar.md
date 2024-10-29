@@ -1,6 +1,6 @@
 # 🙋‍♂️ 소개
 - [🚀 프로젝트 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
-- [👨‍👩‍👧‍👧 팀원 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%99%8B%E2%80%8D%E2%99%82%EF%B8%8F%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+- [👨‍👩‍👧‍👧 팀원 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A7-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 
 # 📒 문서
 
