@@ -15,7 +15,12 @@
 - [🤝🏼 회의록](https://conscious-chill-1ee.notion.site/12d3b8b7e1a0804cb5eafcf89baeddcb?v=12d3b8b7e1a08157ac23000ca38d75e0&pvs=4)
 
 # 💻 개발 일지
+
+## 💻 공통
+- [[공통] 패키지 매니저 비교](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EB%B9%84%EA%B5%90)
+
 ## 💻 FE
+
 
 ## 💻 BE
 - [[BE] ssh터널링으로  db연결](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-ssh%ED%84%B0%EB%84%90%EB%A7%81%EC%9C%BC%EB%A1%9C--db%EC%97%B0%EA%B2%B0)
