@@ -1,4 +1,6 @@
 # 로컬환경에서 ssh 터널링을 통해 private DB서버에 연결하기
+![image](https://github.com/user-attachments/assets/a322c8f3-92bf-4631-9d0d-29978f5a8ddf)
+
 
 ```tsx
 로컬 → 웹서버 → db서버
