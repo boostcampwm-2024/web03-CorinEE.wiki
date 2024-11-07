@@ -13,3 +13,9 @@
 
 # 🤝🏼 회의록
 - [🤝🏼 회의록](https://conscious-chill-1ee.notion.site/12d3b8b7e1a0804cb5eafcf89baeddcb?v=12d3b8b7e1a08157ac23000ca38d75e0&pvs=4)
+
+# 개발 일지
+## FE
+
+## BE
+- [[BE] ssh터널링으로  db연결](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-ssh%ED%84%B0%EB%84%90%EB%A7%81%EC%9C%BC%EB%A1%9C--db%EC%97%B0%EA%B2%B0)
