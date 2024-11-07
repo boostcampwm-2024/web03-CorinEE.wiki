@@ -18,6 +18,7 @@
 
 ## 💻 공통
 - [[공통] 패키지 매니저 비교](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EB%B9%84%EA%B5%90)
+- [[공통] .yarn/cache](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/.yarn-cache-%ED%8F%B4%EB%8D%94)
 
 ## 💻 FE
 
