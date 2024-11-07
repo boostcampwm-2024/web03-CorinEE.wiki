@@ -22,7 +22,7 @@
 - [[공통] yarn berry zero-install은 못생겼다](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/yarn-berry-zero%E2%80%90install%EC%9D%80-%EB%AA%BB%EC%83%9D%EA%B2%BC%EB%8B%A4) 
 
 ## 💻 FE
-
+- [[FE] TailwindCSS @apply](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/Tailwind-CSS-@apply)
 
 ## 💻 BE
 - [[BE] ssh터널링으로  db연결](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-ssh%ED%84%B0%EB%84%90%EB%A7%81%EC%9C%BC%EB%A1%9C--db%EC%97%B0%EA%B2%B0)
