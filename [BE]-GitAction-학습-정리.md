@@ -380,7 +380,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-			...(test, build와 동일한 패턴)
+      ...(test, build와 동일한 패턴)
       - name: Run linter
         run: npm run lint
 ```
@@ -499,13 +499,13 @@ on:
     branches:
       - dev-be
 jobs:
-	build:
+  build:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout repository
-	    run: actions/checkout@v2  
-		- name: Docker Hub login
-			uses: docker/login-action@v1
+      run: actions/checkout@v2  
+    - name: Docker Hub login
+      uses: docker/login-action@v1
       with:
         username: ${{ secrets.DOCKER_HUB_USERNAME }}
         password: ${{ secrets.DOCKER_HUB_TOKEN }}
@@ -524,8 +524,9 @@ jobs:
         target: /corinee
         overwrite: true
     - name: docker run
-	      uses: appleboy/ssh-action@master
-	      host: ${{ secrets.SSH_HOST }}
+      uses: appleboy/ssh-action@master
+      with:
+        host: ${{ secrets.SSH_HOST }}
         username: ${{ secrets.SSH_USERNAME }}
         password: ${{ secrets.SSH_PASSWORD }}
         port: ${{ secrets.SSH_PORT }}
