@@ -31,3 +31,4 @@
 - [[BE] GitAction 학습 정리](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-GitAction-%ED%95%99%EC%8A%B5-%EC%A0%95%EB%A6%AC)
 - [[BE] Server 생성](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-Server-%EC%83%9D%EC%84%B1)
 - [[BE] CI/CD](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-CI-CD)
+- [[BE] https 적용](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-https-%EC%A0%81%EC%9A%A9)
