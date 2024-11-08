@@ -153,96 +153,43 @@ Node_ENV 환경설정에 따라 분기를 나누도록 했다.
 ```tsx
 import { TypeOrmModuleOptions } from '@nestjs/typeorm';
 import { config } from 'dotenv';
-import { resolve } from 'path';
 import { createTunnel } from 'tunnel-ssh'; 
 
+config();
 //여기서 process.env.NODE_ENV는 실행할 때 NODE_ENV에 대한 정보를 넣어주지 않으면 NULL값입니다.
 //그래서 default값으로 development를 넣어줬습니다.
 const env = process.env.NODE_ENV || 'development';
-const envFileName = `.env.${env}`;
-const envPath = resolve(process.cwd(), envFileName);
+
 ```
-
-### resolve vs join의 차이점?
-
-- resolve
-    - 절대 경로를 반환합니다.
-    - 전달된 인자 중 가장 오른쪽에 있는 절대 경로를 기준으로 그 앞의 경로들을 겷바
-
 ```tsx
-const path = require('path');
+config();
 
-// 절대 경로를 반환
-path.resolve('/foo', 'bar', 'baz');
-// 결과: '/foo/bar/baz'
-
-// 현재 작업 디렉토리를 기준으로 절대 경로를 반환
-path.resolve('foo', 'bar');
-// 예시 결과: '/current/working/directory/foo/bar'
-```
-
-- join
-    - 단순한 경로 문자열을 결합하여 반환
-    - 결과가 반드시 절대 경로가 아닐 수 도 있다.
-
-```tsx
-// 단순 경로 문자열 결합
-path.join('/foo', 'bar', 'baz');
-// 결과: '/foo/bar/baz'
-
-// 상대 경로를 결합한 결과가 여전히 상대 경로
-path.join('foo', 'bar');
-// 결과: 'foo/bar'
-```
-
-```tsx
-config({ path: envPath });
+const env = process.env.NODE_ENV || 'development';
 
 export default async function getTypeOrmConfig(): Promise<TypeOrmModuleOptions> {
-	if (env === 'production') {
-		console.log('배포 환경에서 데이터베이스에 직접 연결합니다.');
-
-		return {
-			type: 'mysql',
-			host: process.env.DB_HOST,
-			port: Number(process.env.DB_PORT),
-			username: process.env.DB_USERNAME,
-			password: process.env.DB_PASSWORD,
-			database: process.env.DB_DATABASE,
-			entities: [__dirname + '/../**/*.entity.{js,ts}'],
-			synchronize: false, 
-		};
-	} else {
-		await setupSshTunnel();
-		console.log('SSH 터널링 설정 완료');
-		console.log('데이터베이스 연결 시도 중...');
-
-		return {
-			type: process.env.DB_TYPE as 'mysql',
-			host: '127.0.0.1', // 로컬 IP
-			port: 3307, // 터널링된 로컬 포트
-			username: process.env.DB_USERNAME,
-			password: process.env.DB_PASSWORD,
-			database: process.env.DB_DATABASE,
-			entities: [__dirname + '/../**/*.entity.{js,ts}'],
-			//엔티티 클래스를 기반으로 DB테이블 자동 생성 여부 옵션
-			synchronize: env === 'development',
-		};
-	}
+	if(env === 'development') await setupSshTunnel();
+	return {
+		type: process.env.DB_TYPE as 'mysql',
+		host: process.env.DB_HOST,
+		port: Number(process.env.DB_PORT),
+		username: process.env.DB_USERNAME,
+		password: process.env.DB_PASSWORD,
+		database: process.env.DB_DATABASE,
+		entities: [__dirname + '/../**/*.entity.{js,ts}'],
+		synchronize: Boolean(process.env.DB_SYNCHRONIZE), 
+	};
 }
 
 async function setupSshTunnel(): Promise<void> {
 	return new Promise((resolve, reject) => {
 		const sshOptions = {
-			host: process.env.SSH_HOST, //public IP
-			port: Number(process.env.SSH_PORT), //TCP 연결 포트
-			username: process.env.SSH_USER, //public User
-			password: process.env.SSH_PASSWORD, //public password
+			host: process.env.SSH_HOST,
+			port: Number(process.env.SSH_PORT),
+			username: process.env.SSH_USER,
+			password: process.env.SSH_PASSWORD,
 		};
 
-		const port = 3307; // 로컬에서 사용할 포트
-
-		tunnel(sshOptions, port)
+		tunnel(sshOptions, process.env.DB_PORT)
 			.then(() => {
 				resolve();
 			})
@@ -256,16 +203,16 @@ async function setupSshTunnel(): Promise<void> {
 function tunnel(sshOptions, port, autoClose = true): Promise<void> {
 	return new Promise((resolve, reject) => {
 		const forwardOptions = {
-			srcAddr: '127.0.0.1',//로컬에서 들어갈 IP
-			srcPort: port,//로컬에서 들어갈 port
+			srcAddr: process.env.DB_HOST,
+			srcPort: port,
 			dstAddr: process.env.SSH_DB_HOST, // 원격 DB 서버 IP
-			dstPort: 3306, // 원격 DB 포트
+			dstPort: Number(process.env.SSH_DB_TUNNUL_PORT), // 원격 DB 포트
 		};
-		//ssh 터널이 종료 될 때 자동으로 터널을 닫을지 여부
+
 		const tunnelOptions = {
 			autoClose: autoClose,
 		};
-		//서버의 설정을 정의하는 옵션
+
 		const serverOptions = {
 			port: port,
 		};
@@ -281,6 +228,7 @@ function tunnel(sshOptions, port, autoClose = true): Promise<void> {
 			});
 	});
 }
+
 
 ```
 
