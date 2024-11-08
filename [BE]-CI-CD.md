@@ -3,6 +3,7 @@
 [참고 블로그 2](https://velog.io/@gyuzic/Docker%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EB%A9%80%ED%8B%B0-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%B0%B0%ED%8F%AC-React-NestJS-Mysql)
 
 # CI/CD
+![image](https://github.com/user-attachments/assets/3110fc84-82de-4628-821b-6dd6c53ee11e)
 
 Continuous Integration (지속적인 통합) / Continuous Deployment (지속적인 배포)
 
