@@ -26,9 +26,9 @@
 - [[FE] TailwindCSS @apply](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/Tailwind-CSS-@apply)
 
 ## 💻 BE
-- [[BE] ssh터널링으로  db연결](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-ssh%ED%84%B0%EB%84%90%EB%A7%81%EC%9C%BC%EB%A1%9C--db%EC%97%B0%EA%B2%B0)
-- [[BE] 배포환경에서 DB 연결 및 테스트 완료](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-%EB%B0%B0%ED%8F%AC%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-DB-%EC%97%B0%EA%B2%B0-%EB%B0%8F-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%99%84%EB%A3%8C)
-- [[BE] GitAction 학습 정리](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-GitAction-%ED%95%99%EC%8A%B5-%EC%A0%95%EB%A6%AC)
 - [[BE] Server 생성](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-Server-%EC%83%9D%EC%84%B1)
 - [[BE] CI/CD](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-CI-CD)
+- [[BE] GitAction 학습 정리](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-GitAction-%ED%95%99%EC%8A%B5-%EC%A0%95%EB%A6%AC)
+- [[BE] ssh터널링으로  db연결](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-ssh%ED%84%B0%EB%84%90%EB%A7%81%EC%9C%BC%EB%A1%9C--db%EC%97%B0%EA%B2%B0)
+- [[BE] 배포환경에서 DB 연결 및 테스트 완료](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-%EB%B0%B0%ED%8F%AC%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-DB-%EC%97%B0%EA%B2%B0-%EB%B0%8F-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%99%84%EB%A3%8C)
 - [[BE] https 적용](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-https-%EC%A0%81%EC%9A%A9)
