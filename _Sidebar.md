@@ -8,6 +8,7 @@
 - [📑 그라운드 룰](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%93%91-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [🔒 컨벤션](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%94%92-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🚩 깃 브랜치 전략](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%9A%A9-%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [📜 API 명세서](https://conscious-chill-1ee.notion.site/API-12d3b8b7e1a0813eafbeff56dc6792e8)
 
 # ☀️ 데일리 스크럼
 - [☀️ 데일리 스크럼](https://conscious-chill-1ee.notion.site/12d3b8b7e1a081fc8ff9cceb96094b0a?pvs=4)
