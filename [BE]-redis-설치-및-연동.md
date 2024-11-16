@@ -26,11 +26,13 @@ import { config } from 'dotenv';
 config();
 
 async function bootstrap() {
+  await setupSshTunnel();
   const app = await NestFactory.create(AppModule);
 
 ```
 
 - dotenv .env파일 config를 main.ts로 이동
+- 터널링을 메인에서 실행
 
 # ssh터널링 추가
 
