@@ -36,3 +36,4 @@
 - [[BE] upbit api 연결 및 SSE api](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-upbit-api-%EC%97%B0%EA%B2%B0-%EB%B0%8F-SSE-api)
 - [[BE] SSE 구현](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-SSE-%EA%B5%AC%ED%98%84)
 - [[BE] SSE 에러](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-SSE-%EC%97%90%EB%9F%AC)
+- [[BE] redis 설치 및 연동](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-redis-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%97%B0%EB%8F%99)
