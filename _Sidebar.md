@@ -25,6 +25,7 @@
 
 ## 💻 FE
 - [[FE] TailwindCSS @apply](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/Tailwind-CSS-@apply)
+- [[FE] axios interceptor로 로그인 필요한 api 개선하기](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BFE%5D-axios-interceptor%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%95%84%EC%9A%94%ED%95%9C-api-%EB%93%A4-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
 
 ## 💻 BE
 - [[BE] Server 생성](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-Server-%EC%83%9D%EC%84%B1)
