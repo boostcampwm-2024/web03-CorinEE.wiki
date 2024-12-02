@@ -28,6 +28,7 @@
 - [[FE] TailwindCSS @apply](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/Tailwind-CSS-@apply)
 - [[FE] 사이드 바 상태관리](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%EC%82%AC%EC%9D%B4%EB%93%9C-%EB%B0%94-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC)
 - [[FE] axios interceptor로 로그인 필요한 api 개선하기](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BFE%5D-axios-interceptor%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%95%84%EC%9A%94%ED%95%9C-api-%EB%93%A4-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
+- [[FE] Tanstack Query로 구현하는 무한 스크롤 차트](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/TanstackQuery-%EB%A1%9C-%EA%B5%AC%ED%98%84%ED%95%98%EB%8A%94-%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%B0%A8%ED%8A%B8)
 - [[FE] 차트 무한 스크롤링 최적화](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BFE%5D-%EC%B0%A8%ED%8A%B8-%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94)
 
 
