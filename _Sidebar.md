@@ -41,7 +41,7 @@
 
 # 🙋‍♂️ 소개
 - [🏠 노션 홈](https://conscious-chill-1ee.notion.site/CorinEE-46d438f9c98747db9593ce2b575e6c48?pvs=74)
-- [🚀 프로젝트 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%9A%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
+- [🚀 프로젝트 구조](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%9A%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 - [👨‍👩‍👧‍👧 팀원 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A7-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 
 # 📒 문서
