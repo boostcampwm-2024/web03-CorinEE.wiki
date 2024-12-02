@@ -16,6 +16,12 @@
 # 🤝🏼 회의록
 - [🤝🏼 회의록](https://conscious-chill-1ee.notion.site/12d3b8b7e1a0804cb5eafcf89baeddcb?v=12d3b8b7e1a08157ac23000ca38d75e0&pvs=4)
 
+# ✏️ 기획서
+- [✏️ 기획서](https://conscious-chill-1ee.notion.site/12d3b8b7e1a0817c9c1dc43471899aaa?pvs=4)
+
+# 📑 API 명세서
+- [📑 API 명세서](https://conscious-chill-1ee.notion.site/API-12d3b8b7e1a0813eafbeff56dc6792e8?pvs=4)
+
 # 💻 개발 일지
 
 ## 💻 공통
