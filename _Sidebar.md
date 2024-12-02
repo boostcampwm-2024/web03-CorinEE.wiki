@@ -55,3 +55,4 @@
 - [[BE] 비회원 체험 기능](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-%EB%B9%84%ED%9A%8C%EC%9B%90-%EC%B2%B4%ED%97%98-%EA%B8%B0%EB%8A%A5)
 - [[BE] Nginx 학습 정리](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-Nginx-%ED%95%99%EC%8A%B5-%EC%A0%95%EB%A6%AC)
 - [[BE] Mixed Content와 HTTPS 보안 구현하기](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-Mixed-Content%EC%99%80-HTTPS-%EB%B3%B4%EC%95%88-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
+- [[BE] 매수 매도 로직 구현 및 개선 과정](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-%EB%A7%A4%EC%88%98-%EB%A7%A4%EB%8F%84-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84-%EB%B0%8F-%EA%B0%9C%EC%84%A0-%EA%B3%BC%EC%A0%95)
