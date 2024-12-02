@@ -1,5 +1,9 @@
 <div align='center'>
 
+![image](https://github.com/user-attachments/assets/93e6cf51-bbf4-45a3-b8e5-08d882d4fa3e)
+
+[www.corinee.site](https://www.corinee.site)
+
 [팀 노션](https://conscious-chill-1ee.notion.site/CorinEE-46d438f9c98747db9593ce2b575e6c48?pvs=74) | [유저시나리오](https://excalidraw.com/#room=3d37fd3fcb2d95e1de41,ClKxNYNhLuV1QEP4bbJzxg)
 
 </div>
