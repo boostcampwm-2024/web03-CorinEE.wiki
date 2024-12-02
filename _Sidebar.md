@@ -41,3 +41,4 @@
 - [[BE] redis 설치 및 연동](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-redis-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%97%B0%EB%8F%99)
 - [[BE] 트랜잭션 락](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EB%9D%BD)
 - [[BE] Oauth CORS](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-Oauth-CORS)
+- [[BE] QueryRunner 사용 시 발생한 문제점과 해결방안](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-QueryRunner-%EC%82%AC%EC%9A%A9-%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C%EC%A0%90%EA%B3%BC-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EC%95%88)
