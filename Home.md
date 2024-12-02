@@ -4,7 +4,9 @@
 
 [www.corinee.site](https://www.corinee.site)
 
-[팀 노션](https://conscious-chill-1ee.notion.site/CorinEE-46d438f9c98747db9593ce2b575e6c48?pvs=74) | [유저시나리오](https://excalidraw.com/#room=3d37fd3fcb2d95e1de41,ClKxNYNhLuV1QEP4bbJzxg)
+[팀원 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A7-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C) |  [팀 노션](https://conscious-chill-1ee.notion.site/CorinEE-46d438f9c98747db9593ce2b575e6c48?pvs=74) | [유저시나리오](https://excalidraw.com/#room=3d37fd3fcb2d95e1de41,ClKxNYNhLuV1QEP4bbJzxg)
+
+[그라운드 룰](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%93%91-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0) | [컨벤션](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%94%92-%EC%BB%A8%EB%B2%A4%EC%85%98) |[Git 브랜치 전략](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%9A%A9-%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5) | [API 명세서](https://conscious-chill-1ee.notion.site/API-12d3b8b7e1a0813eafbeff56dc6792e8)
 
 </div>
 
