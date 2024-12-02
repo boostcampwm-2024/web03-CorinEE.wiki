@@ -3,20 +3,6 @@
 - [🚀 프로젝트 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%9A%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 - [👨‍👩‍👧‍👧 팀원 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A7-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 
-# 📒 문서
-
-- [📑 그라운드 룰](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%93%91-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [🔒 컨벤션](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%94%92-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [🚩 깃 브랜치 전략](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%9A%A9-%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-- [📜 API 명세서](https://conscious-chill-1ee.notion.site/API-12d3b8b7e1a0813eafbeff56dc6792e8)
-- [✏️ 기획서](https://conscious-chill-1ee.notion.site/12d3b8b7e1a0817c9c1dc43471899aaa?pvs=4)
-
-# ☀️ 데일리 스크럼
-- [☀️ 데일리 스크럼](https://conscious-chill-1ee.notion.site/12d3b8b7e1a081fc8ff9cceb96094b0a?pvs=4)
-
-# 🤝🏼 회의록
-- [🤝🏼 회의록](https://conscious-chill-1ee.notion.site/12d3b8b7e1a0804cb5eafcf89baeddcb?v=12d3b8b7e1a08157ac23000ca38d75e0&pvs=4)
-
 # 💻 개발 일지
 
 ## 💻 공통
@@ -57,3 +43,17 @@
 - [[BE] Nginx 학습 정리](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-Nginx-%ED%95%99%EC%8A%B5-%EC%A0%95%EB%A6%AC)
 - [[BE] Mixed Content와 HTTPS 보안 구현하기](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-Mixed-Content%EC%99%80-HTTPS-%EB%B3%B4%EC%95%88-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 - [[BE] 매수 매도 로직 구현 및 개선 과정](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-%EB%A7%A4%EC%88%98-%EB%A7%A4%EB%8F%84-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84-%EB%B0%8F-%EA%B0%9C%EC%84%A0-%EA%B3%BC%EC%A0%95)
+
+# 📒 문서
+
+- [📑 그라운드 룰](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%93%91-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [🔒 컨벤션](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%94%92-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [🚩 깃 브랜치 전략](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%9A%A9-%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [📜 API 명세서](https://conscious-chill-1ee.notion.site/API-12d3b8b7e1a0813eafbeff56dc6792e8)
+- [✏️ 기획서](https://conscious-chill-1ee.notion.site/12d3b8b7e1a0817c9c1dc43471899aaa?pvs=4)
+
+# ☀️ 데일리 스크럼
+- [☀️ 데일리 스크럼](https://conscious-chill-1ee.notion.site/12d3b8b7e1a081fc8ff9cceb96094b0a?pvs=4)
+
+# 🤝🏼 회의록
+- [🤝🏼 회의록](https://conscious-chill-1ee.notion.site/12d3b8b7e1a0804cb5eafcf89baeddcb?v=12d3b8b7e1a08157ac23000ca38d75e0&pvs=4)
