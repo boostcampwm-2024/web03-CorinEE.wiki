@@ -1,8 +1,3 @@
-# 🙋‍♂️ 소개
-- [🏠 노션 홈](https://conscious-chill-1ee.notion.site/CorinEE-46d438f9c98747db9593ce2b575e6c48?pvs=74)
-- [🚀 프로젝트 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%9A%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
-- [👨‍👩‍👧‍👧 팀원 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A7-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
-
 # 💻 개발 일지
 
 ## 💻 공통
@@ -44,6 +39,11 @@
 - [[BE] Mixed Content와 HTTPS 보안 구현하기](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-Mixed-Content%EC%99%80-HTTPS-%EB%B3%B4%EC%95%88-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 - [[BE] 매수 매도 로직 구현 및 개선 과정](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-%EB%A7%A4%EC%88%98-%EB%A7%A4%EB%8F%84-%EB%A1%9C%EC%A7%81-%EA%B5%AC%ED%98%84-%EB%B0%8F-%EA%B0%9C%EC%84%A0-%EA%B3%BC%EC%A0%95)
 
+# 🙋‍♂️ 소개
+- [🏠 노션 홈](https://conscious-chill-1ee.notion.site/CorinEE-46d438f9c98747db9593ce2b575e6c48?pvs=74)
+- [🚀 프로젝트 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%9A%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
+- [👨‍👩‍👧‍👧 팀원 소개](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A7-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+
 # 📒 문서
 
 - [📑 그라운드 룰](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%93%91-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
@@ -57,3 +57,5 @@
 
 # 🤝🏼 회의록
 - [🤝🏼 회의록](https://conscious-chill-1ee.notion.site/12d3b8b7e1a0804cb5eafcf89baeddcb?v=12d3b8b7e1a08157ac23000ca38d75e0&pvs=4)
+
+
