@@ -44,3 +44,5 @@
 - [[BE] QueryRunner 사용 시 발생한 문제점과 해결방안](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-QueryRunner-%EC%82%AC%EC%9A%A9-%EC%8B%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C%EC%A0%90%EA%B3%BC-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EC%95%88)
 - [[BE] Git Action 학습 정리](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-Git-Action-%ED%95%99%EC%8A%B5-%EC%A0%95%EB%A6%AC)
 - [[BE] NestJS 학습 정리](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-NestJS-%ED%95%99%EC%8A%B5-%EC%A0%95%EB%A6%AC)
+- [[BE] 로그인 기능 및 리프레시토큰](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EB%A6%AC%ED%94%84%EB%A0%88%EC%8B%9C%ED%86%A0%ED%81%B0)
+- [[BE] 비회원 체험 기능](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-%EB%B9%84%ED%9A%8C%EC%9B%90-%EC%B2%B4%ED%97%98-%EA%B8%B0%EB%8A%A5)
