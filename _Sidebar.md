@@ -39,3 +39,4 @@
 - [[BE] SSE 구현](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-SSE-%EA%B5%AC%ED%98%84)
 - [[BE] SSE 에러](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-SSE-%EC%97%90%EB%9F%AC)
 - [[BE] redis 설치 및 연동](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-redis-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%97%B0%EB%8F%99)
+- [[BE] 트랜잭션 락](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BBE%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EB%9D%BD)
