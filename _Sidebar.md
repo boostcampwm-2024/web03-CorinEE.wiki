@@ -29,6 +29,7 @@
 - [[FE] 캐러셀 구현](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%EB%A9%94%EC%9D%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%BA%90%EB%9F%AC%EC%85%80-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
 - [[FE] 사이드 바 상태관리](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%EC%82%AC%EC%9D%B4%EB%93%9C-%EB%B0%94-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC)
 - [[FE] axios interceptor로 로그인 필요한 api 개선하기](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BFE%5D-axios-interceptor%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%95%84%EC%9A%94%ED%95%9C-api-%EB%93%A4-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
+- [[FE] Tanstack Query API 최적화](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/Tanstack-Query-API-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [[FE] Tanstack Query로 구현하는 무한 스크롤 차트](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/TanstackQuery-%EB%A1%9C-%EA%B5%AC%ED%98%84%ED%95%98%EB%8A%94-%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EC%B0%A8%ED%8A%B8)
 - [[FE] 차트 무한 스크롤링 최적화](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5BFE%5D-%EC%B0%A8%ED%8A%B8-%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [[FE] 고차 컴포넌트를 활용한 접근 제어](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%EA%B3%A0%EC%B0%A8-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A0%91%EA%B7%BC-%EC%A0%9C%EC%96%B4)
