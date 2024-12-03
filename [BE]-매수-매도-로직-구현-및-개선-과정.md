@@ -644,8 +644,6 @@ SELL:BTC =&gt; [{price: 49000, quantity: 2.0, user_id: 456}, ...]
 </li>
 </ol>
 <hr>
-<h3><strong>5. 결론</strong></h3>
-<p>SQL에서 Redis로 전환하면서 저희는 서비스의 핵심인 <strong>실시간 거래 처리</strong>에서 큰 성과를 거둘 수 있었습니다. 앞으로도 Redis와 SQL의 강점을 적절히 활용해 사용자에게 더욱 빠르고 안정적인 서비스를 제공할 수 있는 방안을 찾아보겠습니다.</p>
-<!-- notionvc: 72abe308-b5a6-4e18-8925-04cd9b31ff87 --><!--EndFragment-->
+
 </body>
 </html>
