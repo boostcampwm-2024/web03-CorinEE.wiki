@@ -4,6 +4,7 @@
 - [[공통] 패키지 매니저 비교](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%A7%A4%EB%8B%88%EC%A0%80-%EB%B9%84%EA%B5%90)
 - [[공통] .yarn/cache](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/.yarn-cache-%ED%8F%B4%EB%8D%94)
 - [[공통] yarn berry zero-install은 못생겼다](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/yarn-berry-zero%E2%80%90install%EC%9D%80-%EB%AA%BB%EC%83%9D%EA%B2%BC%EB%8B%A4) 
+- [[공통] 배포 환경에서 웹소켓 에러 및 구조 개선](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%5B%EA%B3%B5%ED%86%B5%5D-%EB%B0%B0%ED%8F%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%97%90%EB%9F%AC-%EB%B0%8F-%EA%B5%AC%EC%A1%B0-%EA%B0%9C%EC%84%A0)
 
 ## 💻 FE
 - [[FE] TailwindCSS @apply](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/Tailwind-CSS-@apply)
