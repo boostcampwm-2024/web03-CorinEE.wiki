@@ -126,7 +126,9 @@ _💡**이러한 미체결 정보를 서버에서는 어떻게 실시간으로 �
 이때, DB 조회에 시간이 걸리면 그 사이 현재가 정보가 바뀌어 매수/매도 로직에 진입하더라도 거래가 체결되지 않는 문제가 발생했습니다. (추측)
 이 문제를 해결하기 위해 Redis를 사용하여 데이터를 캐싱하고, DB 조회 시간을 단축시킬 수 있도록 시스템을 개선하기로 결정했습니다.</p>
 <h2>기존 방법</h2>
-<pre><code class="language-tsx"> private buildTradeSearchQuery(
+
+```tsx
+private buildTradeSearchQuery(
     queryBuilder: SelectQueryBuilder&lt;Trade&gt;,
     coinPrices: CoinPriceDto[],
     tradeType: string,
@@ -153,7 +155,8 @@ _💡**이러한 미체결 정보를 서버에서는 어떻게 실시간으로 �
       }
     });
   }
-</code></pre>
+
+```
 <p>기존의 쿼리를 생성해 TradeDB를 조회하는 방법입니다.</p>
 <h3><strong>코드 설명</strong></h3>
 <ul>
@@ -179,7 +182,10 @@ _💡**이러한 미체결 정보를 서버에서는 어떻게 실시간으로 �
 </ul>
 <p>SQL 기반은 <strong>정합성</strong>과 <strong>복잡한 조건 처리</strong>에 강점이 있지만, 우리 서비스처럼 <strong>실시간 처리와 대량 트래픽</strong>이 중요한 환경에서는 성능이 한계에 도달할 수 있습니다. Redis로 전환하면 이러한 한계를 극복하고, 실시간 트레이딩의 요구를 충족하는 시스템을 구현할 수 있습니다.</p>
 <h2>개선 방법</h2>
-<pre><code class="language-tsx">async findMatchingTrades(
+
+```tsx
+
+async findMatchingTrades(
     tradeType: TRADE_TYPES.BUY | TRADE_TYPES.SELL,
     coinPrices: CoinPriceDto[],
   ) {
@@ -228,7 +234,8 @@ _💡**이러한 미체결 정보를 서버에서는 어떻게 실시간으로 �
     );
     return result;
   }
-</code></pre>
+
+```
 
 ![image](https://github.com/user-attachments/assets/9db6d674-bd10-443f-9b8f-7f1afec140d6)
 
